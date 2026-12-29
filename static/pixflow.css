@@ -1,0 +1,208 @@
+/* PixFlow violet dark theme — same tokens as the Streamlit app (theme/style.py) */
+:root {
+	--pf-plane: #0b0912;
+	--pf-card: #17131f;
+	--pf-violet: #8b5cf6;
+	--pf-violet-2: #c084fc;
+	--pf-soft: #c4b5fd;
+	--pf-ink: #ece9f6;
+	--pf-ink-2: #c9c4dc;
+	--pf-muted: #8f8aa6;
+}
+
+html, body {
+	background:
+		radial-gradient(900px 480px at 12% -8%, rgba(139, 92, 246, 0.16), transparent 60%),
+		radial-gradient(700px 420px at 100% 0%, rgba(192, 132, 252, 0.08), transparent 60%),
+		var(--pf-plane) !important;
+	background-attachment: fixed !important;
+}
+
+article.markdown, .markdown {
+	color: var(--pf-ink-2);
+}
+
+.markdown h1 {
+	font-size: 2.05rem !important;
+	font-weight: 750 !important;
+	letter-spacing: -0.01em;
+	background: linear-gradient(90deg, #f5f3ff, var(--pf-soft) 55%, var(--pf-violet-2));
+	-webkit-background-clip: text;
+	background-clip: text;
+	color: transparent !important;
+	margin-bottom: 0.6rem !important;
+}
+
+.markdown h2 {
+	color: var(--pf-ink) !important;
+	font-size: 1.22rem !important;
+	font-weight: 650 !important;
+	margin-top: 2.1rem !important;
+	padding-left: 12px;
+	border-left: 3px solid var(--pf-violet);
+}
+
+.markdown h3 { color: var(--pf-ink) !important; }
+
+.markdown strong { color: var(--pf-ink); }
+
+.markdown a { color: var(--pf-soft); }
+
+.markdown hr {
+	border-color: rgba(139, 92, 246, 0.22) !important;
+	margin: 2.4rem 0 !important;
+}
+
+.markdown li { margin: 0.3rem 0; }
+
+/* chart panels */
+.markdown .chart-container, .markdown div[class*="chart"] > div:has(> canvas) {
+	border-radius: 14px;
+}
+
+.pf-panel {
+	background: rgba(23, 19, 31, 0.78);
+	border: 1px solid rgba(139, 92, 246, 0.16);
+	border-radius: 14px;
+	padding: 10px 12px 4px;
+	margin: 10px 0 14px;
+}
+
+.pf-caption {
+	font-size: 0.84rem;
+	color: var(--pf-muted);
+	margin: 6px 0 14px;
+	line-height: 1.5;
+}
+
+.pf-period {
+	display: inline-block;
+	padding: 4px 12px;
+	border-radius: 999px;
+	font-size: 0.8rem;
+	color: var(--pf-soft);
+	background: rgba(139, 92, 246, 0.12);
+	border: 1px solid rgba(139, 92, 246, 0.3);
+	margin: 6px 0 4px;
+}
+
+.pf-grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.pf-grid32 { display: grid; grid-template-columns: 3fr 2fr; gap: 18px; align-items: center; }
+@media (max-width: 900px) { .pf-grid2, .pf-grid32 { grid-template-columns: 1fr; } }
+
+.pf-filters {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px 16px;
+	align-items: flex-end;
+	padding: 12px 14px;
+	margin: 10px 0 6px;
+	border-radius: 12px;
+	background: rgba(23, 19, 31, 0.7);
+	border: 1px solid rgba(139, 92, 246, 0.18);
+}
+
+/* home */
+.pf-hero {
+	display: grid;
+	grid-template-columns: 2.2fr 1fr;
+	gap: 22px;
+	padding: 22px 24px;
+	border-radius: 18px;
+	background: linear-gradient(150deg, rgba(139, 92, 246, 0.16), rgba(23, 19, 31, 0.9) 60%);
+	border: 1px solid rgba(139, 92, 246, 0.28);
+	box-shadow: 0 14px 40px rgba(0, 0, 0, 0.4);
+	margin: 8px 0 26px;
+}
+@media (max-width: 900px) { .pf-hero { grid-template-columns: 1fr; } }
+.pf-links { display: flex; flex-direction: column; gap: 9px; }
+.pf-links a {
+	display: block;
+	text-align: center;
+	padding: 9px 12px;
+	border-radius: 10px;
+	color: #f5f3ff !important;
+	text-decoration: none !important;
+	font-weight: 600;
+	background: rgba(139, 92, 246, 0.16);
+	border: 1px solid rgba(139, 92, 246, 0.4);
+	transition: background 0.15s ease;
+}
+.pf-links a:hover { background: rgba(139, 92, 246, 0.32); }
+
+.pf-dash {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	gap: 16px;
+	margin: 12px 0 8px;
+}
+@media (max-width: 1000px) { .pf-dash { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.pf-dash > a {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+	padding: 18px 18px 16px;
+	border-radius: 16px;
+	background: rgba(23, 19, 31, 0.85);
+	border: 1px solid rgba(139, 92, 246, 0.2);
+	color: var(--pf-ink-2) !important;
+	text-decoration: none !important;
+	overflow: hidden;
+	transition: transform 0.15s ease, border-color 0.15s ease;
+}
+.pf-dash > a::before {
+	content: '';
+	position: absolute;
+	inset: 0 0 auto 0;
+	height: 3px;
+	background: linear-gradient(90deg, var(--pf-violet), var(--pf-violet-2));
+}
+.pf-dash > a:hover { transform: translateY(-2px); border-color: rgba(192, 132, 252, 0.55); }
+.pf-dash .t { color: var(--pf-ink); font-weight: 650; font-size: 1.02rem; }
+.pf-dash .d { font-size: 0.9rem; line-height: 1.5; flex: 1; }
+.pf-dash .go { color: var(--pf-soft); font-weight: 600; font-size: 0.88rem; }
+
+.pf-gridn { display: grid; grid-template-columns: repeat(var(--cols), minmax(0, 1fr)); gap: 18px; }
+@media (max-width: 1000px) { .pf-gridn { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.pf-details { margin: 10px 0; border: 1px solid rgba(139, 92, 246, 0.2); border-radius: 12px; padding: 8px 14px; background: rgba(23, 19, 31, 0.6); }
+.pf-details summary { cursor: pointer; color: var(--pf-ink); font-weight: 600; padding: 4px 0; }
+
+/* ---- End of page: "Behind this page" ---- */
+.pf-end {
+	margin-top: 56px;
+	padding-top: 28px;
+	border-top: 1px solid rgba(139, 92, 246, 0.25);
+}
+.pf-end-source { color: var(--pf-muted, #8f8aa6); font-size: 0.92rem; line-height: 1.55; }
+.pf-end-source strong { color: var(--pf-ink, #ece9f6); }
+.pf-sql-all > summary { cursor: pointer; font-weight: 600; color: var(--pf-soft, #c4b5fd); padding: 4px 0; }
+.pf-sql { margin: 8px 0; border-left: 2px solid rgba(139, 92, 246, 0.35); padding-left: 12px; }
+.pf-sql > summary { cursor: pointer; color: #c9c4dc; font-size: 0.88rem; }
+.pf-sql pre {
+	margin: 8px 0 4px;
+	padding: 12px 14px;
+	background: rgba(11, 9, 18, 0.85);
+	border: 1px solid rgba(139, 92, 246, 0.18);
+	border-radius: 10px;
+	color: #d8d3ea;
+	font-size: 0.8rem;
+	line-height: 1.5;
+	overflow-x: auto;
+	white-space: pre;
+}
+.pf-pager { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 28px 0 18px; }
+.pf-pager a {
+	display: flex; flex-direction: column; gap: 4px;
+	padding: 14px 18px;
+	border: 1px solid rgba(139, 92, 246, 0.25);
+	border-radius: 12px;
+	background: rgba(23, 19, 31, 0.7);
+	text-decoration: none;
+	transition: border-color 0.15s ease, transform 0.15s ease;
+}
+.pf-pager a:hover { border-color: rgba(192, 132, 252, 0.6); transform: translateY(-2px); }
+.pf-pager a.next { text-align: right; }
+.pf-pager span { color: #8f8aa6; font-size: 0.8rem; }
+.pf-pager strong { color: #ece9f6; font-size: 1rem; }
+.pf-foot { text-align: center; margin-top: 8px; }

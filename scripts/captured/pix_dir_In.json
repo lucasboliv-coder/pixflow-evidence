@@ -1,0 +1,395 @@
+[
+ {
+  "kind": "title",
+  "path": [],
+  "text": "PIX Traded"
+ },
+ {
+  "kind": "sidebar_header",
+  "path": [],
+  "text": "Filters"
+ },
+ {
+  "kind": "widget",
+  "path": [],
+  "label": "Date range",
+  "key": "Date range",
+  "options": null,
+  "value": "(datetime.date(2024, 1, 1), datetime.date(2026, 3, 17))"
+ },
+ {
+  "kind": "widget",
+  "path": [],
+  "label": "Status",
+  "key": "Status",
+  "options": [
+   "All",
+   "CONFIRMED",
+   "FAILED",
+   "PENDING"
+  ],
+  "value": "All"
+ },
+ {
+  "kind": "widget",
+  "path": [],
+  "label": "Amount (R$)",
+  "key": "Amount (R$)",
+  "options": null,
+  "value": "(20.0, 23427.22)"
+ },
+ {
+  "kind": "section",
+  "path": [],
+  "text": "Real data — masked"
+ },
+ {
+  "kind": "markdown",
+  "path": [],
+  "text": "Aggregated from the real records of the group's crypto-payments company. Counts and dollar amounts are masked (see Home); **growth rates, shares and take rates are the real ones**. Values in US\\$. The sidebar filters don't apply to this block.",
+  "html": false
+ },
+ {
+  "kind": "markdown",
+  "path": [],
+  "text": "**How to read it.** Every crypto purchase or sale starts or ends in BRL, and the BRL leg runs on one of three **fiat rails**: **PIX** (Brazil's instant payment system, 24/7), **boleto** (a bank slip that settles in a day or two) and **ATM** cash. The platform charges a fee on that leg, so its fiat revenue is simply *volume × take rate* on each rail. The block looks at how volume grew, where it runs, what each rail earns, and when in the week the money moves.",
+  "html": false
+ },
+ {
+  "kind": "kpis",
+  "path": [],
+  "cards": [
+   {
+    "label": "Fiat volume, YoY (2025-12)",
+    "value": "+49%",
+    "positive": "True"
+   },
+   {
+    "label": "PIX share of volume (Jan–Jul 2025)",
+    "value": "96.6%"
+   },
+   {
+    "label": "Blended take rate (Jan–Jul 2025)",
+    "value": "1.16%"
+   },
+   {
+    "label": "Refund rate (Sep 2025)",
+    "value": "2.5%"
+   }
+  ]
+ },
+ {
+  "kind": "section",
+  "path": [],
+  "text": "Fiat volume and transactions by month"
+ },
+ {
+  "kind": "chart",
+  "path": [],
+  "title": null,
+  "traces": [
+   {
+    "type": "bar",
+    "name": "Transactions"
+   },
+   {
+    "type": "scatter",
+    "name": "Volume (US$)"
+   }
+  ]
+ },
+ {
+  "kind": "markdown",
+  "path": [],
+  "text": "Two different growth modes show up. **2024 grows by size**: volume jumps **3.0×** from July to August 2024 — the same month the withdrawal ticket steps up (see Users & Ticket) — while transaction counts rise steadily. **2025 grows by frequency**: from January to December transactions move **+244%** and volume **+43%**, so the average ticket changes by **-58%** — and with active users only **+12%**, the extra transactions come from the same people transacting more often: **3.1×** as many transactions per active user by year-end. Users splitting their flows into more, smaller operations is a sign of habit — the platform becoming part of routine money movement — but it's harder on unit economics, since each transaction carries roughly the same processing and support cost however small it is.",
+  "html": false
+ },
+ {
+  "kind": "section",
+  "path": [],
+  "text": "Rails — where volume runs and what each earns (Jan–Jul 2025)"
+ },
+ {
+  "kind": "chart",
+  "path": [
+   "col1/2"
+  ],
+  "title": "Share of volume vs. share of revenue",
+  "traces": [
+   {
+    "type": "bar",
+    "name": "Share of volume"
+   },
+   {
+    "type": "bar",
+    "name": "Share of revenue"
+   }
+  ]
+ },
+ {
+  "kind": "chart",
+  "path": [
+   "col2/2"
+  ],
+  "title": "Take rate by rail",
+  "traces": [
+   {
+    "type": "bar",
+    "name": null
+   }
+  ]
+ },
+ {
+  "kind": "markdown",
+  "path": [],
+  "text": "PIX carries **96.6%** of the volume and, even at the lowest take rate (1.13%), **94%** of the fiat revenue. The ordering matches what each rail typically costs to operate in Brazil: boleto (2.05%) involves bank-slip fees and slower settlement, ATM (3.17%) cash handling. Those rails earn more per dollar but move too little to matter to the total — so the blended take rate (**1.16%**) is effectively the PIX rate, and any pressure on PIX pricing hits nearly all fiat revenue at once.",
+  "html": false
+ },
+ {
+  "kind": "section",
+  "path": [],
+  "text": "When the money moves — share of value by weekday (Sep 2025)"
+ },
+ {
+  "kind": "chart",
+  "path": [],
+  "title": null,
+  "traces": [
+   {
+    "type": "bar",
+    "name": null
+   }
+  ]
+ },
+ {
+  "kind": "markdown",
+  "path": [],
+  "text": "PIX runs 24/7, yet **90%** of the value moves Monday to Friday and **Fri** alone carries **29%** — 2.1× an even share. Money here follows business routines, not the rail's availability. Operationally, the peak day sets the BRL liquidity and the support staffing the platform needs; a weekly average would understate both. Over the same four weeks, **49%** of the value came in and 51% went out — close to balanced, with inflows and outflows largely offsetting each other over the month.",
+  "html": false
+ },
+ {
+  "kind": "section",
+  "path": [],
+  "text": "What this data can't tell"
+ },
+ {
+  "kind": "markdown",
+  "path": [],
+  "text": "- **The rail mix over time.** Rail shares and take rates cover Jan–Jul 2025 only.\n- **A typical week.** The weekday pattern is four weeks of one month; a single large client can move it.\n- **Why the ticket fell.** The 2025 ticket decline is read from monthly totals, without user-level data.\n- **Absolute scale.** Counts and US\\$ amounts are masked — compare them over time, not against other sources.",
+  "html": false
+ },
+ {
+  "kind": "divider",
+  "path": []
+ },
+ {
+  "kind": "section",
+  "path": [],
+  "text": "Modeled activity — synthetic"
+ },
+ {
+  "kind": "markdown",
+  "path": [],
+  "text": "A transaction-level PIX history generated algorithmically (Jan 2024 – Mar 2026), used for the direction, status and correlation views below. It runs in R\\$, the currency PIX itself settles in. The sidebar filters apply from here down.",
+  "html": false
+ },
+ {
+  "kind": "period",
+  "path": [],
+  "text": "01/01/2024 — 03/17/2026"
+ },
+ {
+  "kind": "widget",
+  "path": [],
+  "label": "Direction",
+  "key": "Direction",
+  "options": [
+   "Combined",
+   "In",
+   "Out"
+  ],
+  "value": "In"
+ },
+ {
+  "kind": "kpis",
+  "path": [],
+  "cards": [
+   {
+    "label": "Total volume",
+    "value": "R$ 45,028,706"
+   },
+   {
+    "label": "Total fees",
+    "value": "R$ 487,056"
+   },
+   {
+    "label": "Average ticket",
+    "value": "R$ 445.87"
+   },
+   {
+    "label": "Transactions",
+    "value": "100,991"
+   }
+  ]
+ },
+ {
+  "kind": "section",
+  "path": [
+   "tab:Overview"
+  ],
+  "text": "Volume traded by month"
+ },
+ {
+  "kind": "markdown",
+  "path": [
+   "tab:Overview"
+  ],
+  "text": "Total PIX volume moved each month, by direction — the base trend the KPIs above roll up from.",
+  "html": false
+ },
+ {
+  "kind": "chart",
+  "path": [
+   "tab:Overview"
+  ],
+  "title": null,
+  "traces": [
+   {
+    "type": "scatter",
+    "name": "In"
+   }
+  ]
+ },
+ {
+  "kind": "markdown",
+  "path": [
+   "tab:Overview"
+  ],
+  "text": "**PIX In** peaks at R\\$ 4,239,901 in 2025-10, then settles to R\\$ 3,849,636 by 2026-02 (-9% off the peak).",
+  "html": false
+ },
+ {
+  "kind": "section",
+  "path": [
+   "tab:Overview"
+  ],
+  "text": "Net flow by month"
+ },
+ {
+  "kind": "markdown",
+  "path": [
+   "tab:Overview"
+  ],
+  "text": "Incoming volume minus outgoing, per month — positive means the operation is a net recipient of funds that month, negative means more moved out than in.",
+  "html": false
+ },
+ {
+  "kind": "chart",
+  "path": [
+   "tab:Overview"
+  ],
+  "title": null,
+  "traces": [
+   {
+    "type": "bar",
+    "name": null
+   }
+  ]
+ },
+ {
+  "kind": "markdown",
+  "path": [
+   "tab:Overview"
+  ],
+  "text": "Over the period, the operation is a **net recipient of R\\$ 11,324,084** overall. Strongest net inflow: **2025-10** (R\\$ +1,943,151); weakest: **2024-01** (R\\$ +2,595).",
+  "html": false
+ },
+ {
+  "kind": "section",
+  "path": [
+   "tab:Time & Yearly"
+  ],
+  "text": "Year-over-year comparison"
+ },
+ {
+  "kind": "chart",
+  "path": [
+   "tab:Time & Yearly"
+  ],
+  "title": "Monthly volume by year",
+  "traces": [
+   {
+    "type": "scatter",
+    "name": "2024"
+   },
+   {
+    "type": "scatter",
+    "name": "2025"
+   },
+   {
+    "type": "scatter",
+    "name": "2026"
+   }
+  ]
+ },
+ {
+  "kind": "markdown",
+  "path": [
+   "tab:Time & Yearly"
+  ],
+  "text": "**2026** closes **175% ahead of 2025** overall (R\\$ 10,108,711 vs R\\$ 3,681,212), led by **March** (+188% year-over-year). Same days in both years: Mar 1–17, 2026 vs Mar 1–17, 2025, since March 2026 is still partial (the chart shows full months).",
+  "html": false
+ },
+ {
+  "kind": "section",
+  "path": [
+   "tab:Transactions"
+  ],
+  "text": "High-value transactions"
+ },
+ {
+  "kind": "dataframe",
+  "path": [
+   "tab:Transactions"
+  ],
+  "columns": [
+   "user_id",
+   "direction",
+   "amount_brl",
+   "fee_brl",
+   "status",
+   "created_at"
+  ]
+ },
+ {
+  "kind": "section",
+  "path": [
+   "tab:Correlation"
+  ],
+  "text": "Amount × Fee"
+ },
+ {
+  "kind": "chart",
+  "path": [
+   "tab:Correlation"
+  ],
+  "title": null,
+  "traces": [
+   {
+    "type": "scattergl",
+    "name": ""
+   },
+   {
+    "type": "scattergl",
+    "name": ""
+   }
+  ]
+ },
+ {
+  "kind": "caption",
+  "path": [
+   "tab:Correlation"
+  ],
+  "text": "Correlation (Pearson): 0.94"
+ }
+]

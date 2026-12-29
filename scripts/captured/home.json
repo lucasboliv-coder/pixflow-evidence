@@ -1,0 +1,233 @@
+[
+ {
+  "kind": "section",
+  "path": [
+   "container:pf_hero"
+  ],
+  "text": "About the Author"
+ },
+ {
+  "kind": "markdown",
+  "path": [
+   "container:pf_hero",
+   "col1/2"
+  ],
+  "text": "**Lucas Bastos** — Data Analyst focused on ETL, data modeling and revenue analytics. Currently the first data hire at a crypto-payments fintech, building pipelines and dashboards for PIX, crypto and banking transactions from the ground up; previously in EdTech planning/forecasting and manufacturing BI. This app is a portfolio piece built to showcase that kind of work end-to-end — data generation, modeling, and dashboard design. Each product dashboard (Users, PIX, Blockchain) opens with a block of real operating data, mathematically masked, followed by a synthetic transaction-level history calibrated to it; Financial Projections runs on real financial models, masked the same way (see the disclaimer below).",
+  "html": false
+ },
+ {
+  "kind": "link",
+  "path": [
+   "container:pf_hero",
+   "col2/2"
+  ],
+  "label": "Resume",
+  "url": "https://raw.githubusercontent.com/lucasboliv-coder/pix-analytics-portfolio/master/docs/Lucas_Bastos_Resume.pdf"
+ },
+ {
+  "kind": "link",
+  "path": [
+   "container:pf_hero",
+   "col2/2"
+  ],
+  "label": "LinkedIn",
+  "url": "https://www.linkedin.com/in/lucas-bastos-56756084/"
+ },
+ {
+  "kind": "link",
+  "path": [
+   "container:pf_hero",
+   "col2/2"
+  ],
+  "label": "GitHub",
+  "url": "https://github.com/lucasboliv-coder"
+ },
+ {
+  "kind": "link",
+  "path": [
+   "container:pf_hero",
+   "col2/2"
+  ],
+  "label": "Email",
+  "url": "mailto:lucasboliv@gmail.com"
+ },
+ {
+  "kind": "markdown",
+  "path": [],
+  "text": "---",
+  "html": false
+ },
+ {
+  "kind": "title",
+  "path": [],
+  "text": "PixFlow Analytics — PixFlow & NovaPay Finance"
+ },
+ {
+  "kind": "markdown",
+  "path": [],
+  "text": "Data Analyst portfolio project — product and financial dashboards for two fictional companies of a payments/crypto fintech group, **PixFlow** and **NovaPay Finance**.",
+  "html": false
+ },
+ {
+  "kind": "info",
+  "path": [],
+  "text": "**Two different kinds of \"not real\" in this app — worth telling apart.** The transaction-level views on Users, PIX and Blockchain are synthetic: generated algorithmically (`data_gen/generator.py`, fixed seed). PixFlow itself is a fictional brand created for this portfolio. **Each of those pages opens with a block of real data** — monthly aggregates only, with counts and dollar amounts masked and growth rates, shares and conversion rates kept real. **Financial Projections** is different: it's real data. Company names are fictionalized, and every figure has been run through a random, per-company mathematical operation — generated once and never recorded, including by me — before publishing. Growth rates and cost/revenue ratios closely track the real model (aside from rounding); the absolute numbers can't be reverse-engineered from what's published. See that page for details."
+ },
+ {
+  "kind": "section",
+  "path": [],
+  "text": "Synthetic dataset overview"
+ },
+ {
+  "kind": "kpis",
+  "path": [],
+  "cards": [
+   {
+    "label": "Registered users",
+    "value": "11,182"
+   },
+   {
+    "label": "PIX volume (in + out)",
+    "value": "R$ 78,138,871"
+   },
+   {
+    "label": "On-chain volume",
+    "value": "US$ 3,553,305"
+   },
+   {
+    "label": "Total transactions",
+    "value": "196,187"
+   }
+  ]
+ },
+ {
+  "kind": "markdown",
+  "path": [],
+  "text": "**Simulated period:** 01/01/2024 — 03/17/2026",
+  "html": false
+ },
+ {
+  "kind": "section",
+  "path": [],
+  "text": "Dashboards"
+ },
+ {
+  "kind": "markdown",
+  "path": [
+   "col1/4",
+   "container:pf_dash_1"
+  ],
+  "text": "#### Users & Avg Ticket",
+  "html": false
+ },
+ {
+  "kind": "markdown",
+  "path": [
+   "col1/4",
+   "container:pf_dash_1"
+  ],
+  "text": "Active user growth, sign-up → KYC funnel and average ticket by direction. *(real data, masked + synthetic history)*",
+  "html": false
+ },
+ {
+  "kind": "page_link",
+  "path": [
+   "col1/4",
+   "container:pf_dash_1"
+  ],
+  "page": "pages/users_and_ticket.py",
+  "label": "Open dashboard"
+ },
+ {
+  "kind": "markdown",
+  "path": [
+   "col2/4",
+   "container:pf_dash_2"
+  ],
+  "text": "#### PIX Traded",
+  "html": false
+ },
+ {
+  "kind": "markdown",
+  "path": [
+   "col2/4",
+   "container:pf_dash_2"
+  ],
+  "text": "Fiat volume, rail mix and take rates, weekday pattern, plus status and value×fee views. *(real data, masked + synthetic history)*",
+  "html": false
+ },
+ {
+  "kind": "page_link",
+  "path": [
+   "col2/4",
+   "container:pf_dash_2"
+  ],
+  "page": "pages/pix_in_out.py",
+  "label": "Open dashboard"
+ },
+ {
+  "kind": "markdown",
+  "path": [
+   "col3/4",
+   "container:pf_dash_3"
+  ],
+  "text": "#### Blockchain",
+  "html": false
+ },
+ {
+  "kind": "markdown",
+  "path": [
+   "col3/4",
+   "container:pf_dash_3"
+  ],
+  "text": "On-chain and bridge activity, by symbol, with year-over-year comparison and status analysis. *(real data, masked + synthetic history)*",
+  "html": false
+ },
+ {
+  "kind": "page_link",
+  "path": [
+   "col3/4",
+   "container:pf_dash_3"
+  ],
+  "page": "pages/blockchain.py",
+  "label": "Open dashboard"
+ },
+ {
+  "kind": "markdown",
+  "path": [
+   "col4/4",
+   "container:pf_dash_4"
+  ],
+  "text": "#### Financial Projections",
+  "html": false
+ },
+ {
+  "kind": "markdown",
+  "path": [
+   "col4/4",
+   "container:pf_dash_4"
+  ],
+  "text": "Revenue, costs and client growth for the group's two companies, projected through 2029 across 3 scenarios. *(real data, mathematically masked)*",
+  "html": false
+ },
+ {
+  "kind": "page_link",
+  "path": [
+   "col4/4",
+   "container:pf_dash_4"
+  ],
+  "page": "pages/financial_projections.py",
+  "label": "Open dashboard"
+ },
+ {
+  "kind": "markdown",
+  "path": [],
+  "text": "---",
+  "html": false
+ },
+ {
+  "kind": "caption",
+  "path": [],
+  "text": "Stack: Streamlit + Plotly + pandas/numpy. [Source code on GitHub](https://github.com/lucasboliv-coder/pix-analytics-portfolio)."
+ }
+]

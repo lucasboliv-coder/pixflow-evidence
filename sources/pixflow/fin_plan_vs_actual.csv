@@ -1,0 +1,14 @@
+month,ord,value,kind
+2025-01,0,100.0,Seeded (matches by construction)
+2025-02,1,100.0,Seeded (matches by construction)
+2025-03,2,100.0,Seeded (matches by construction)
+2025-04,3,100.0,Seeded (matches by construction)
+2025-05,4,100.0,Seeded (matches by construction)
+2025-06,5,100.0,Seeded (matches by construction)
+2025-07,6,100.0,Seeded (matches by construction)
+2025-08,7,132.00061217959123,Gap rule
+2025-09,8,174.24161615786852,Gap rule
+2025-10,9,229.99999999999997,Realized
+2025-11,10,255.1274191458064,Gap rule
+2025-12,11,283.0,Realized
+2026-01,12,235.0,Realized

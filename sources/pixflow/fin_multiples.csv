@@ -1,0 +1,9 @@
+company,metric,ord,mult
+PixFlow,Clients,0,1.17004210948466
+PixFlow,Volume per client,1,2.1595099328218113
+PixFlow,Revenue per client (yearly),2,2.7361211279196844
+PixFlow,Take rate,3,1.2670102074244323
+NovaPay Finance,Clients,0,3.4219956871201727
+NovaPay Finance,Volume per client,1,0.3319123029321094
+NovaPay Finance,Revenue per client (yearly),2,0.3310385528139967
+NovaPay Finance,Take rate,3,0.997367527173913

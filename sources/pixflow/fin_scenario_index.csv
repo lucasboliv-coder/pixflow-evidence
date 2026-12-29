@@ -1,0 +1,37 @@
+company,row,ord,scenario,index
+PixFlow,Clients (end-2029),0,Conservative,100.0
+PixFlow,Clients (end-2029),0,Pessimistic,40.87301587301587
+PixFlow,Clients (end-2029),0,Optimistic,261.11111111111114
+PixFlow,Volume,1,Conservative,100.0
+PixFlow,Volume,1,Pessimistic,20.505050505050505
+PixFlow,Volume,1,Optimistic,131.31313131313132
+PixFlow,Revenue,2,Conservative,100.0
+PixFlow,Revenue,2,Pessimistic,41.015625
+PixFlow,Revenue,2,Optimistic,98.046875
+PixFlow,Revenue per client (5-year),3,Conservative,100.0
+PixFlow,Revenue per client (5-year),3,Pessimistic,100.34890776699031
+PixFlow,Revenue per client (5-year),3,Optimistic,37.5498670212766
+PixFlow,Total costs,4,Conservative,100.0
+PixFlow,Total costs,4,Pessimistic,41.14441416893733
+PixFlow,Total costs,4,Optimistic,107.08446866485014
+PixFlow,EBITDA,5,Conservative,100.0
+PixFlow,EBITDA,5,Pessimistic,40.689655172413794
+PixFlow,EBITDA,5,Optimistic,75.17241379310344
+NovaPay Finance,Clients (end-2029),0,Conservative,100.0
+NovaPay Finance,Clients (end-2029),0,Pessimistic,40.976645435244166
+NovaPay Finance,Clients (end-2029),0,Optimistic,261.1464968152866
+NovaPay Finance,Volume,1,Conservative,100.0
+NovaPay Finance,Volume,1,Pessimistic,40.98197300480116
+NovaPay Finance,Volume,1,Optimistic,260.73693269317874
+NovaPay Finance,Revenue,2,Conservative,100.0
+NovaPay Finance,Revenue,2,Pessimistic,32.73871983210913
+NovaPay Finance,Revenue,2,Optimistic,208.409533803028
+NovaPay Finance,Revenue per client (5-year),3,Conservative,100.0
+NovaPay Finance,Revenue per client (5-year),3,Pessimistic,79.89604684416268
+NovaPay Finance,Revenue per client (5-year),3,Optimistic,79.80560196847658
+NovaPay Finance,Total costs,4,Conservative,100.0
+NovaPay Finance,Total costs,4,Pessimistic,41.015048686928296
+NovaPay Finance,Total costs,4,Optimistic,200.0295072292712
+NovaPay Finance,EBITDA,5,Conservative,100.0
+NovaPay Finance,EBITDA,5,Pessimistic,24.192565508836076
+NovaPay Finance,EBITDA,5,Optimistic,217.06276660572823

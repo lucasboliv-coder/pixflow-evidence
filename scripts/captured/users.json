@@ -1,0 +1,396 @@
+[
+ {
+  "kind": "title",
+  "path": [],
+  "text": "Active Users & Avg Ticket"
+ },
+ {
+  "kind": "sidebar_header",
+  "path": [],
+  "text": "Filters"
+ },
+ {
+  "kind": "widget",
+  "path": [],
+  "label": "Period (created_at)",
+  "key": "Period (created_at)",
+  "options": null,
+  "value": "(datetime.date(2024, 1, 1), datetime.date(2026, 3, 17))"
+ },
+ {
+  "kind": "section",
+  "path": [],
+  "text": "Real data — masked"
+ },
+ {
+  "kind": "markdown",
+  "path": [],
+  "text": "Aggregated from the real records of the group's crypto-payments company. Counts and dollar amounts are masked (see Home); **growth rates, conversion rates and ratios are the real ones**. Values in US\\$. The sidebar filters don't apply to this block.",
+  "html": false
+ },
+ {
+  "kind": "markdown",
+  "path": [],
+  "text": "**How to read it.** A user moves through three stages: **sign-up** (acquisition), **KYC** — identity verification, required before moving money (activation) — and **transacting** in a given month (an *active user*, the engagement metric). Growth that only shows up in sign-ups is marketing; growth that reaches active users is product. The block follows users down that path, then looks at how much each of them moves.",
+  "html": false
+ },
+ {
+  "kind": "kpis",
+  "path": [],
+  "cards": [
+   {
+    "label": "Active users, YoY (2025-12)",
+    "value": "+49%",
+    "positive": "True"
+   },
+   {
+    "label": "Active users, 2024 → 2025",
+    "value": "3.7×"
+   },
+   {
+    "label": "KYC completed ÷ sign-ups (Jan–Jul 2025)",
+    "value": "16.7%"
+   },
+   {
+    "label": "Out ÷ in ticket (2025-12)",
+    "value": "10.0×"
+   }
+  ]
+ },
+ {
+  "kind": "section",
+  "path": [],
+  "text": "Active users by month"
+ },
+ {
+  "kind": "chart",
+  "path": [],
+  "title": null,
+  "traces": [
+   {
+    "type": "scatter",
+    "name": "Active users"
+   }
+  ]
+ },
+ {
+  "kind": "markdown",
+  "path": [],
+  "text": "2024 is a build-up year: active users grow **2.5×** from January to December. 2025 opens with a step up and then **flattens** — it peaks in **2025-08** and ends the year -12% off that peak. The year-over-year rate tells the same story from another angle: **+230%** in Jan 2025, **+49%** by 2025-12. The base is still growing, but decelerating — the typical S-curve of a product that has captured its early, easy-to-reach users and now needs a new channel or segment to keep compounding.",
+  "html": false
+ },
+ {
+  "kind": "section",
+  "path": [],
+  "text": "Sign-up → KYC — Jan to Jul 2025"
+ },
+ {
+  "kind": "chart",
+  "path": [],
+  "title": null,
+  "traces": [
+   {
+    "type": "bar",
+    "name": "New sign-ups"
+   },
+   {
+    "type": "bar",
+    "name": "KYC completed"
+   },
+   {
+    "type": "scatter",
+    "name": "KYC ÷ sign-ups (%)"
+   }
+  ]
+ },
+ {
+  "kind": "markdown",
+  "path": [],
+  "text": "January and February bring **3.0×** the sign-ups of the months that follow — but only **14%** of them complete KYC, against **20%** from March on. That's the classic signature of a volume push: the extra sign-ups are lower-intent, so the funnel widens at the top and leaks more below: 3.0× the sign-ups at 14% instead of 20% yields about **2.0×** the verified users, not 3.0×. The lesson for any acquisition budget is to judge a channel by **cost per verified user**, not cost per sign-up. After the spike, conversion settles in a stable ~19–24% band.",
+  "html": false
+ },
+ {
+  "kind": "section",
+  "path": [],
+  "text": "Average ticket — money in vs. money out"
+ },
+ {
+  "kind": "chart",
+  "path": [],
+  "title": null,
+  "traces": [
+   {
+    "type": "scatter",
+    "name": "In (BRL deposits)"
+   },
+   {
+    "type": "scatter",
+    "name": "Out (BRL withdrawals)"
+   }
+  ]
+ },
+ {
+  "kind": "markdown",
+  "path": [],
+  "text": "Until mid-2024 the two tickets sit close together (out ÷ in averages **1.3×**). In **August 2024** the withdrawal ticket steps up **5.3×** in a single month and never comes back down: from then on a withdrawal averages **4.4×** a deposit. Deposits stay small and frequent; withdrawals turn large and lumpy. A step change this sharp usually means a **new kind of user** rather than existing users changing habits — for example higher-balance clients who sell crypto in large blocks. That's a hypothesis the monthly totals can't confirm, but the implication holds either way: larger, lumpier withdrawals now set how much BRL the platform must keep on hand, so liquidity planning has to cover the size of the biggest days, not just the monthly average.",
+  "html": false
+ },
+ {
+  "kind": "section",
+  "path": [],
+  "text": "What this data can't tell"
+ },
+ {
+  "kind": "markdown",
+  "path": [],
+  "text": "- **Cohorts.** KYC completed in a month isn't only that month's sign-ups — users verify later — so the KYC rate is a period ratio, not a true cohort conversion.\n- **Retention.** Monthly active counts can't separate new users from returning ones.\n- **Who the large tickets are.** The out-ticket break is read from averages; there's no user-level data behind it here.\n- **Absolute scale.** Counts and US\\$ amounts are masked — compare them over time, not against other sources.",
+  "html": false
+ },
+ {
+  "kind": "divider",
+  "path": []
+ },
+ {
+  "kind": "section",
+  "path": [],
+  "text": "Modeled activity — synthetic"
+ },
+ {
+  "kind": "markdown",
+  "path": [],
+  "text": "A transaction-level history generated algorithmically (Jan 2024 – Mar 2026), used for the cohort-style views below that monthly real totals can't support. The sidebar filters apply from here down.",
+  "html": false
+ },
+ {
+  "kind": "period",
+  "path": [],
+  "text": "01/01/2024 — 03/17/2026"
+ },
+ {
+  "kind": "kpis",
+  "path": [],
+  "cards": [
+   {
+    "label": "Active — PIX In",
+    "value": "10,440"
+   },
+   {
+    "label": "Active — PIX Out",
+    "value": "10,431"
+   },
+   {
+    "label": "Unique users (total)",
+    "value": "10,808"
+   },
+   {
+    "label": "Average ticket",
+    "value": "R$ 418.79"
+   }
+  ]
+ },
+ {
+  "kind": "section",
+  "path": [
+   "tab:Monthly Trend"
+  ],
+  "text": "Active users by month — PIX In vs PIX Out"
+ },
+ {
+  "kind": "chart",
+  "path": [
+   "tab:Monthly Trend"
+  ],
+  "title": null,
+  "traces": [
+   {
+    "type": "scatter",
+    "name": "PIX In"
+   },
+   {
+    "type": "scatter",
+    "name": "PIX Out"
+   }
+  ]
+ },
+ {
+  "kind": "section",
+  "path": [
+   "tab:Monthly Trend"
+  ],
+  "text": "What the trend shows"
+ },
+ {
+  "kind": "kpis",
+  "path": [
+   "tab:Monthly Trend"
+  ],
+  "cards": [
+   {
+    "label": "PIX In — total growth",
+    "value": "13,517%",
+    "positive": "True"
+   },
+   {
+    "label": "PIX Out — total growth",
+    "value": "16,742%",
+    "positive": "True"
+   }
+  ]
+ },
+ {
+  "kind": "markdown",
+  "path": [
+   "tab:Monthly Trend",
+   "col1/2"
+  ],
+  "text": "**PIX In** peaks at 5,839 active users in 2026-01, then settles to 5,719 by 2026-02 (-2% off the peak).",
+  "html": false
+ },
+ {
+  "kind": "markdown",
+  "path": [
+   "tab:Monthly Trend",
+   "col2/2"
+  ],
+  "text": "**PIX Out** grows from 38 active users in 2024-01 to 6,400 by 2026-02 — a 16,742% increase, still climbing as of the latest month.",
+  "html": false
+ },
+ {
+  "kind": "markdown",
+  "path": [
+   "tab:Monthly Trend"
+  ],
+  "text": "**Takeaway:** both directions move the same way over the period, but **PIX Out** grows faster (16,742% vs. 13,517% for PIX In).",
+  "html": false
+ },
+ {
+  "kind": "section",
+  "path": [
+   "tab:Year-over-Year"
+  ],
+  "text": "Year-over-year comparison — active users"
+ },
+ {
+  "kind": "chart",
+  "path": [
+   "tab:Year-over-Year"
+  ],
+  "title": null,
+  "traces": [
+   {
+    "type": "bar",
+    "name": "2025"
+   },
+   {
+    "type": "bar",
+    "name": "2026"
+   }
+  ]
+ },
+ {
+  "kind": "markdown",
+  "path": [
+   "tab:Year-over-Year"
+  ],
+  "text": "**2026** closes **186% ahead of 2025** overall (23,250 vs 8,122), led by **February** (+198% year-over-year). Same days in both years: Mar 1–17, 2026 vs Mar 1–17, 2025, since March 2026 is still partial (the chart shows full months).",
+  "html": false
+ },
+ {
+  "kind": "section",
+  "path": [
+   "tab:Avg Ticket"
+  ],
+  "text": "Average ticket by month — PIX In vs PIX Out"
+ },
+ {
+  "kind": "chart",
+  "path": [
+   "tab:Avg Ticket"
+  ],
+  "title": null,
+  "traces": [
+   {
+    "type": "scatter",
+    "name": "PIX In"
+   },
+   {
+    "type": "scatter",
+    "name": "PIX Out"
+   }
+  ]
+ },
+ {
+  "kind": "markdown",
+  "path": [
+   "tab:Avg Ticket"
+  ],
+  "text": "Across the period, the average PIX **In** ticket (R\\$ 445.87) runs **15% higher** than PIX **Out** (R\\$ 386.84).",
+  "html": false
+ },
+ {
+  "kind": "section",
+  "path": [
+   "tab:Data"
+  ],
+  "text": "General data"
+ },
+ {
+  "kind": "kpis",
+  "path": [
+   "tab:Data"
+  ],
+  "cards": [
+   {
+    "label": "Unique wallets",
+    "value": "11,182"
+   },
+   {
+    "label": "Analyzed period",
+    "value": "01/01/2024 – 03/17/2026"
+   }
+  ]
+ },
+ {
+  "kind": "section",
+  "path": [
+   "tab:Data"
+  ],
+  "text": "Raw data (sample)"
+ },
+ {
+  "kind": "dataframe",
+  "path": [
+   "tab:Data",
+   "expander:Active users — In"
+  ],
+  "columns": [
+   "user_id",
+   "direction",
+   "amount_brl",
+   "fee_brl",
+   "status",
+   "created_at",
+   "month",
+   "year",
+   "month_num"
+  ]
+ },
+ {
+  "kind": "dataframe",
+  "path": [
+   "tab:Data",
+   "expander:Active users — Out"
+  ],
+  "columns": [
+   "user_id",
+   "direction",
+   "amount_brl",
+   "fee_brl",
+   "status",
+   "created_at",
+   "month",
+   "year",
+   "month_num"
+  ]
+ }
+]

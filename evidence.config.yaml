@@ -1,0 +1,43 @@
+appearance:
+  default: dark
+  switcher: false
+
+theme:
+  # Same palette as the Streamlit app (theme/charts.py), validated for dark mode
+  colorPalettes:
+    default:
+      light: ["#8b5cf6", "#e5673a", "#0fa396", "#c98a10", "#db4f9a", "#4f8de0"]
+      dark: ["#8b5cf6", "#e5673a", "#0fa396", "#c98a10", "#db4f9a", "#4f8de0"]
+  colorScales:
+    default:
+      light: ["#ede9fe", "#6d28d9"]
+      dark: ["#2e1065", "#c4b5fd"]
+  colors:
+    primary:
+      light: "#7c3aed"
+      dark: "#8b5cf6"
+    accent:
+      light: "#c084fc"
+      dark: "#c084fc"
+    base:
+      light: "#ffffff"
+      dark: "#0b0912"
+    info:
+      light: "#7c3aed"
+      dark: "#a78bfa"
+    positive:
+      light: "#16a34a"
+      dark: "#4ade80"
+    warning:
+      light: "#c98a10"
+      dark: "#fbbf24"
+    negative:
+      light: "#dc2626"
+      dark: "#f87171"
+
+plugins:
+  components:
+    "@evidence-dev/core-components": {}
+  datasources:
+    "@evidence-dev/csv": {}
+    "@evidence-dev/duckdb": {}

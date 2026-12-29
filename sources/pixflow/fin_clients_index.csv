@@ -1,0 +1,33 @@
+company,series,ord,year,ix
+PixFlow,Retail clients,0,2026,100.0
+PixFlow,Retail clients,0,2027,115.7676348547718
+PixFlow,Retail clients,0,2028,109.12863070539419
+PixFlow,Retail clients,0,2029,103.52697095435686
+PixFlow,Institutional clients,1,2026,100.0
+PixFlow,Institutional clients,1,2027,216.1676646706587
+PixFlow,Institutional clients,1,2028,336.52694610778445
+PixFlow,Institutional clients,1,2029,505.98802395209583
+PixFlow,Volume processed,2,2026,100.0
+PixFlow,Volume processed,2,2027,145.03816793893128
+PixFlow,Volume processed,2,2028,197.70992366412216
+PixFlow,Volume processed,2,2029,252.67175572519082
+PixFlow,Revenue per client (yearly),3,2026,100.0
+PixFlow,Revenue per client (yearly),3,2027,148.81301240743386
+PixFlow,Revenue per client (yearly),3,2028,207.87877426179176
+PixFlow,Revenue per client (yearly),3,2029,273.61211279196846
+NovaPay Finance,Retail clients,0,2026,100.0
+NovaPay Finance,Retail clients,0,2027,174.06679764243614
+NovaPay Finance,Retail clients,0,2028,257.3673870333988
+NovaPay Finance,Retail clients,0,2029,341.8467583497053
+NovaPay Finance,Institutional clients,1,2026,100.0
+NovaPay Finance,Institutional clients,1,2027,215.45454545454547
+NovaPay Finance,Institutional clients,1,2028,336.3636363636364
+NovaPay Finance,Institutional clients,1,2029,505.4545454545455
+NovaPay Finance,Volume processed,2,2026,100.0
+NovaPay Finance,Volume processed,2,2027,104.32098765432099
+NovaPay Finance,Volume processed,2,2028,108.64197530864197
+NovaPay Finance,Volume processed,2,2029,113.58024691358024
+NovaPay Finance,Revenue per client (yearly),3,2026,100.0
+NovaPay Finance,Revenue per client (yearly),3,2027,59.66272850839177
+NovaPay Finance,Revenue per client (yearly),3,2028,42.16615047194946
+NovaPay Finance,Revenue per client (yearly),3,2029,33.10385528139967

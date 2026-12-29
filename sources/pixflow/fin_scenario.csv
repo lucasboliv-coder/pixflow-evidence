@@ -1,0 +1,52 @@
+company,kpi,scenario,value
+PixFlow,Retail Clients (EoP),Conservative,252000
+PixFlow,Retail Clients (EoP),Pessimistic,103000
+PixFlow,Retail Clients (EoP),Optimistic,658000
+PixFlow,Institutional Clients (EoP),Conservative,19700
+PixFlow,Institutional Clients (EoP),Pessimistic,8090
+PixFlow,Institutional Clients (EoP),Optimistic,51500
+PixFlow,Volume Processed,Conservative,990000000
+PixFlow,Volume Processed,Pessimistic,203000000
+PixFlow,Volume Processed,Optimistic,1300000000
+PixFlow,Gross Revenue,Conservative,5120000
+PixFlow,Gross Revenue,Pessimistic,2100000
+PixFlow,Gross Revenue,Optimistic,5020000
+PixFlow,Total Costs,Conservative,3670000
+PixFlow,Total Costs,Pessimistic,1510000
+PixFlow,Total Costs,Optimistic,3930000
+PixFlow,Customer Support Expenses,Conservative,397000
+PixFlow,Customer Support Expenses,Pessimistic,163000
+PixFlow,Customer Support Expenses,Optimistic,794000
+PixFlow,Estimated EBITDA,Conservative,1450000
+PixFlow,Estimated EBITDA,Pessimistic,590000
+PixFlow,Estimated EBITDA,Optimistic,1090000
+NovaPay Finance,Retail Clients (EoP),Conservative,4710000
+NovaPay Finance,Retail Clients (EoP),Pessimistic,1930000
+NovaPay Finance,Retail Clients (EoP),Optimistic,12300000
+NovaPay Finance,Institutional Clients (EoP),Conservative,13000
+NovaPay Finance,Institutional Clients (EoP),Pessimistic,5320
+NovaPay Finance,Institutional Clients (EoP),Optimistic,33900
+NovaPay Finance,Volume Processed,Conservative,1324680000
+NovaPay Finance,Volume Processed,Pessimistic,542880000
+NovaPay Finance,Volume Processed,Optimistic,3453930000
+NovaPay Finance,Gross Revenue,Conservative,66710000
+NovaPay Finance,Gross Revenue,Pessimistic,21840000
+NovaPay Finance,Gross Revenue,Optimistic,139030000
+NovaPay Finance,Total Costs,Conservative,33890000
+NovaPay Finance,Total Costs,Pessimistic,13900000
+NovaPay Finance,Total Costs,Optimistic,67790000
+NovaPay Finance,People Expenses,Conservative,3920000
+NovaPay Finance,People Expenses,Pessimistic,1610000
+NovaPay Finance,People Expenses,Optimistic,7840000
+NovaPay Finance,Sales & Marketing Expenses,Conservative,503000
+NovaPay Finance,Sales & Marketing Expenses,Pessimistic,206000
+NovaPay Finance,Sales & Marketing Expenses,Optimistic,1010000
+NovaPay Finance,Operations Expenses,Conservative,7200000
+NovaPay Finance,Operations Expenses,Pessimistic,2950000
+NovaPay Finance,Operations Expenses,Optimistic,14410000
+NovaPay Finance,IT Expenses,Conservative,1020000
+NovaPay Finance,IT Expenses,Pessimistic,420000
+NovaPay Finance,IT Expenses,Optimistic,2050000
+NovaPay Finance,Estimated EBITDA,Conservative,32820000
+NovaPay Finance,Estimated EBITDA,Pessimistic,7940000
+NovaPay Finance,Estimated EBITDA,Optimistic,71240000

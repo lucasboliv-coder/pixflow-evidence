@@ -1,0 +1,7 @@
+company,scenario,margin
+PixFlow,Pessimistic,28.095238095238095
+PixFlow,Conservative,28.3203125
+PixFlow,Optimistic,21.713147410358566
+NovaPay Finance,Pessimistic,36.35531135531135
+NovaPay Finance,Conservative,49.19802128616399
+NovaPay Finance,Optimistic,51.240739408760696

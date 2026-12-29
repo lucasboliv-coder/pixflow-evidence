@@ -1,0 +1,883 @@
+[
+ {
+  "kind": "title",
+  "path": [],
+  "text": "Financial Projections"
+ },
+ {
+  "kind": "info",
+  "path": [],
+  "text": "**Unlike the rest of this app, this page is not synthetic — it's real data, mathematically masked.** It's derived from real multi-year financial models I built professionally for the two companies of a payments/fintech group. Company names and product lines are fictionalized, and every figure has additionally been run through a random, per-company mathematical operation — generated once and never recorded — before publishing, so growth rates and cost/revenue ratios closely track the real model (aside from rounding), but the absolute dollar and client-count values can't be reverse-engineered from what's published."
+ },
+ {
+  "kind": "sidebar_header",
+  "path": [],
+  "text": "Filters"
+ },
+ {
+  "kind": "widget",
+  "path": [],
+  "label": "Company (KPI cards)",
+  "key": "Company (KPI cards)",
+  "options": [
+   "PixFlow",
+   "NovaPay Finance"
+  ],
+  "value": "NovaPay Finance"
+ },
+ {
+  "kind": "section",
+  "path": [],
+  "text": "NovaPay Finance — 2025 → 2029 (base forecast)"
+ },
+ {
+  "kind": "kpis",
+  "path": [],
+  "cards": [
+   {
+    "label": "Gross Revenue (2029)",
+    "value": "$14.50M",
+    "delta": "18% vs 2025",
+    "positive": true
+   },
+   {
+    "label": "Estimated EBITDA (2029)",
+    "value": "$7.53M"
+   },
+   {
+    "label": "Retail Clients (2029)",
+    "value": "1.74M"
+   },
+   {
+    "label": "Scenarios modeled",
+    "value": "Conservative / Pessimistic / Optimistic"
+   }
+  ]
+ },
+ {
+  "kind": "section",
+  "path": [
+   "tab:5-Year Trend"
+  ],
+  "text": "Base forecast — how each company's trajectory is shaped"
+ },
+ {
+  "kind": "markdown",
+  "path": [
+   "tab:5-Year Trend"
+  ],
+  "text": "The base forecast is the model's central path — the same figures the Conservative scenario adds up to. **Each company is masked with its own factor**, so their *levels* can't be compared with each other; their *trajectories* can. Everything here is therefore indexed (first year = 100) or expressed as a rate, which the masking doesn't touch.",
+  "html": false
+ },
+ {
+  "kind": "widget",
+  "path": [
+   "tab:5-Year Trend"
+  ],
+  "label": "KPI",
+  "key": "trend_kpi",
+  "options": [
+   "Gross Revenue",
+   "Total Costs",
+   "Estimated EBITDA",
+   "Volume Processed",
+   "Retail Clients (EoP)",
+   "Institutional Clients (EoP)"
+  ],
+  "value": "Institutional Clients (EoP)"
+ },
+ {
+  "kind": "kpis",
+  "path": [
+   "tab:5-Year Trend"
+  ],
+  "cards": [
+   {
+    "label": "PixFlow — CAGR 2026–2029",
+    "value": "71.7%/yr"
+   },
+   {
+    "label": "NovaPay Finance — CAGR 2026–2029",
+    "value": "71.6%/yr"
+   },
+   {
+    "label": "PixFlow — growth, first year → last year",
+    "value": "+116% → +50%"
+   },
+   {
+    "label": "NovaPay Finance — growth, first year → last year",
+    "value": "+115% → +50%"
+   }
+  ]
+ },
+ {
+  "kind": "chart",
+  "path": [
+   "tab:5-Year Trend"
+  ],
+  "title": "Institutional Clients (EoP), indexed (2026 = 100)",
+  "traces": [
+   {
+    "type": "scatter",
+    "name": "PixFlow"
+   },
+   {
+    "type": "scatter",
+    "name": "NovaPay Finance"
+   }
+  ]
+ },
+ {
+  "kind": "section",
+  "path": [
+   "tab:5-Year Trend"
+  ],
+  "text": "Year-over-year change — institutional clients (eop)"
+ },
+ {
+  "kind": "chart",
+  "path": [
+   "tab:5-Year Trend"
+  ],
+  "title": null,
+  "traces": [
+   {
+    "type": "bar",
+    "name": "PixFlow"
+   },
+   {
+    "type": "bar",
+    "name": "NovaPay Finance"
+   }
+  ]
+ },
+ {
+  "kind": "section",
+  "path": [
+   "tab:5-Year Trend"
+  ],
+  "text": "What the institutional clients (eop) trajectory shows"
+ },
+ {
+  "kind": "markdown",
+  "path": [
+   "tab:5-Year Trend",
+   "col1/2"
+  ],
+  "text": "**PixFlow** climbs from 1.7K in 2026 to 8.4K in 2029 — a 406% increase, compounding at roughly 71.7% a year, with growth easing from +116% in the first year to +50% in the last as the base gets larger.",
+  "html": false
+ },
+ {
+  "kind": "markdown",
+  "path": [
+   "tab:5-Year Trend",
+   "col2/2"
+  ],
+  "text": "**NovaPay Finance** climbs from 1.1K in 2026 to 5.6K in 2029 — a 405% increase, compounding at roughly 71.6% a year, with growth easing from +115% in the first year to +50% in the last as the base gets larger.",
+  "html": false
+ },
+ {
+  "kind": "markdown",
+  "path": [
+   "tab:5-Year Trend"
+  ],
+  "text": "**Comparing the two.** On Institutional Clients (EoP), the two companies move almost identically — **71.7%/yr** and **71.6%/yr**, with the same year-over-year shape (+116% → +50%). Matching paths like this usually mean both lines were built from the same growth assumption rather than company-specific drivers.",
+  "html": false
+ },
+ {
+  "kind": "caption",
+  "path": [
+   "tab:5-Year Trend"
+  ],
+  "text": "The 2025 client count is the actual balance when the model was built; 2026–2029 are year-end projections. Growth is measured from 2026 so every year compares year-end to year-end."
+ },
+ {
+  "kind": "section",
+  "path": [
+   "tab:5-Year Trend"
+  ],
+  "text": "What to take from this"
+ },
+ {
+  "kind": "markdown",
+  "path": [
+   "tab:5-Year Trend"
+  ],
+  "text": "- **Read shapes, not sizes.** The two companies are masked separately, so a taller line on a raw chart would say nothing about which business is bigger — only growth rates, indices and margins compare.\n- **Early growth fades by design.** High first-year rates come off small bases; the later, slower years are the better guide to the run-rate the model expects.\n- **All of it is organic.** Neither company runs paid acquisition in this model — the base forecast is what the existing channels deliver, not a ceiling (see Scenario Comparison for the spread around it).",
+  "html": false
+ },
+ {
+  "kind": "section",
+  "path": [
+   "tab:Scenario Comparison"
+  ],
+  "text": "Three scenarios around one base case — 2025-2029"
+ },
+ {
+  "kind": "markdown",
+  "path": [
+   "tab:Scenario Comparison"
+  ],
+  "text": "**Conservative is the base case**: its 5-year totals match the base forecast on the 5-Year Trend tab (within 0.1%). The other two flex the one input the model is built on — the **client base**: Pessimistic lands at **0.41×** Conservative's end-2029 clients, Optimistic at **2.61×**. Volume, revenue and costs then follow from the model's per-client assumptions. That's what makes the comparison useful: when a scenario's revenue doesn't move with its clients, the model is saying something about how each client is monetized.",
+  "html": false
+ },
+ {
+  "kind": "kpis",
+  "path": [
+   "tab:Scenario Comparison"
+  ],
+  "cards": [
+   {
+    "label": "PixFlow — 5-yr revenue, downside → upside (base = 100)",
+    "value": "41 → 98"
+   },
+   {
+    "label": "NovaPay Finance — 5-yr revenue, downside → upside (base = 100)",
+    "value": "33 → 208"
+   },
+   {
+    "label": "PixFlow — 5-yr EBITDA margin, lowest–highest case",
+    "value": "22–28%"
+   },
+   {
+    "label": "NovaPay Finance — 5-yr EBITDA margin, lowest–highest case",
+    "value": "36–51%"
+   }
+  ]
+ },
+ {
+  "kind": "section",
+  "path": [
+   "tab:Scenario Comparison"
+  ],
+  "text": "Range of outcomes — Conservative = 100"
+ },
+ {
+  "kind": "chart",
+  "path": [
+   "tab:Scenario Comparison",
+   "col1/2"
+  ],
+  "title": "PixFlow",
+  "traces": [
+   {
+    "type": "scatter",
+    "name": null
+   },
+   {
+    "type": "scatter",
+    "name": null
+   },
+   {
+    "type": "scatter",
+    "name": null
+   },
+   {
+    "type": "scatter",
+    "name": null
+   },
+   {
+    "type": "scatter",
+    "name": null
+   },
+   {
+    "type": "scatter",
+    "name": null
+   },
+   {
+    "type": "scatter",
+    "name": "Pessimistic"
+   },
+   {
+    "type": "scatter",
+    "name": "Conservative"
+   },
+   {
+    "type": "scatter",
+    "name": "Optimistic"
+   }
+  ]
+ },
+ {
+  "kind": "chart",
+  "path": [
+   "tab:Scenario Comparison",
+   "col2/2"
+  ],
+  "title": "NovaPay Finance",
+  "traces": [
+   {
+    "type": "scatter",
+    "name": null
+   },
+   {
+    "type": "scatter",
+    "name": null
+   },
+   {
+    "type": "scatter",
+    "name": null
+   },
+   {
+    "type": "scatter",
+    "name": null
+   },
+   {
+    "type": "scatter",
+    "name": null
+   },
+   {
+    "type": "scatter",
+    "name": null
+   },
+   {
+    "type": "scatter",
+    "name": "Pessimistic"
+   },
+   {
+    "type": "scatter",
+    "name": "Conservative"
+   },
+   {
+    "type": "scatter",
+    "name": "Optimistic"
+   }
+  ]
+ },
+ {
+  "kind": "markdown",
+  "path": [
+   "tab:Scenario Comparison"
+  ],
+  "text": "**PixFlow** — growth without monetization. The Optimistic case brings **2.6×** the clients but only **0.98×** the revenue, so revenue per client (5-year) falls to **38%** of Conservative's, and with costs still rising, EBITDA lands at **75** — below the base case. In this model, more clients are a cost before they're a revenue line: the Optimistic case is missing a monetization assumption (revenue per client that holds as the base grows), which is the first thing to revisit before treating it as upside.",
+  "html": false
+ },
+ {
+  "kind": "markdown",
+  "path": [
+   "tab:Scenario Comparison"
+  ],
+  "text": "**NovaPay Finance** — the scenarios scale coherently. Clients **0.41×** / **2.61×** carry revenue to **0.33×** / **2.08×** and EBITDA to **0.24×** / **2.17×**. EBITDA swings further than revenue because costs and revenue don't move together: in the downside costs fall to **0.41×** while revenue falls to 0.33×, squeezing the margin; in the upside costs rise only **2.00×** against revenue's 2.08×, widening it. Revenue per client (5-year) slips in both flexed cases (80 and 80), so neither scenario is a pure multiple of the base.",
+  "html": false
+ },
+ {
+  "kind": "section",
+  "path": [
+   "tab:Scenario Comparison"
+  ],
+  "text": "Profitability by scenario — 5-year EBITDA margin"
+ },
+ {
+  "kind": "chart",
+  "path": [
+   "tab:Scenario Comparison"
+  ],
+  "title": null,
+  "traces": [
+   {
+    "type": "bar",
+    "name": "Pessimistic"
+   },
+   {
+    "type": "bar",
+    "name": "Conservative"
+   },
+   {
+    "type": "bar",
+    "name": "Optimistic"
+   }
+  ]
+ },
+ {
+  "kind": "markdown",
+  "path": [
+   "tab:Scenario Comparison"
+  ],
+  "text": "**PixFlow** keeps a **22–28%** margin across all three cases (7 points of spread) and is most profitable in the **Conservative** case. **NovaPay Finance** keeps a **36–51%** margin across all three cases (15 points of spread) and is most profitable in the **Optimistic** case. Every scenario stays profitable over the five years for both companies — the downside is a smaller business, not a loss-making one. That's the useful property of a scenario set: it bounds the size of the outcome while showing that the unit economics survive the bad case.",
+  "html": false
+ },
+ {
+  "kind": "section",
+  "path": [
+   "tab:Scenario Comparison"
+  ],
+  "text": "What to take from this"
+ },
+ {
+  "kind": "markdown",
+  "path": [
+   "tab:Scenario Comparison"
+  ],
+  "text": "- **The downside is the better-defined case.** In the Pessimistic case revenue falls to 0.33–0.41× the base across the two companies, with clients, volume and costs all moving down together.\n- **PixFlow's upside is under-modeled, not absent.** Its Optimistic case adds clients and volume without revenue per client (5-year) to match. The Plan vs. Actual tab points the same way: realized bridge revenue already runs well above plan. Both are signals to revisit monetization assumptions, not to discount growth.\n- **Paid acquisition isn't in any case.** All three scenarios are organic — the spread is what the model says the existing growth engine can do, not a ceiling.",
+  "html": false
+ },
+ {
+  "kind": "caption",
+  "path": [
+   "tab:Scenario Comparison"
+  ],
+  "text": "Scenario totals are cumulative 2025-2029; client counts are end-2029 levels; revenue per client (5-year) is 5-year revenue over end-2029 clients. Scenarios are the model's alternatives, not weighted by probability. Full scenario figures are on the Data tab."
+ },
+ {
+  "kind": "section",
+  "path": [
+   "tab:Cost Breakdown"
+  ],
+  "text": "Costs — when the model turns profitable"
+ },
+ {
+  "kind": "widget",
+  "path": [
+   "tab:Cost Breakdown"
+  ],
+  "label": "Company",
+  "key": "cost_company",
+  "options": [
+   "PixFlow",
+   "NovaPay Finance"
+  ],
+  "value": "NovaPay Finance"
+ },
+ {
+  "kind": "kpis",
+  "path": [
+   "tab:Cost Breakdown"
+  ],
+  "cards": [
+   {
+    "label": "Costs as % of revenue, 2025 → 2029",
+    "value": "54% → 48%"
+   },
+   {
+    "label": "First profitable year",
+    "value": "already in 2025"
+   },
+   {
+    "label": "Revenue vs. cost growth",
+    "value": "4% vs 1%/yr"
+   },
+   {
+    "label": "EBITDA margin, 2029",
+    "value": "52%"
+   }
+  ]
+ },
+ {
+  "kind": "chart",
+  "path": [
+   "tab:Cost Breakdown"
+  ],
+  "title": "NovaPay Finance — revenue vs. costs",
+  "traces": [
+   {
+    "type": "scatter",
+    "name": "Gross revenue"
+   },
+   {
+    "type": "scatter",
+    "name": "Total costs"
+   }
+  ]
+ },
+ {
+  "kind": "markdown",
+  "path": [
+   "tab:Cost Breakdown"
+  ],
+  "text": "For **NovaPay Finance**, the business is profitable across the whole window, with costs going from **54%** to **48%** of revenue and the margin from 46% to **52%**. The mechanism is the gap between the two growth rates: revenue compounds at **4%/yr** while costs grow **1%/yr**. When most of the cost base doesn't scale with activity, every extra dollar of revenue falls mostly to profit — *operating leverage*. It cuts both ways: the same structure that widens the margin on the way up would compress it just as fast if revenue fell short.",
+  "html": false
+ },
+ {
+  "kind": "section",
+  "path": [
+   "tab:Cost Breakdown"
+  ],
+  "text": "Cost-to-revenue ratio — both companies"
+ },
+ {
+  "kind": "chart",
+  "path": [
+   "tab:Cost Breakdown"
+  ],
+  "title": null,
+  "traces": [
+   {
+    "type": "scatter",
+    "name": "PixFlow"
+   },
+   {
+    "type": "scatter",
+    "name": "NovaPay Finance"
+   }
+  ]
+ },
+ {
+  "kind": "markdown",
+  "path": [
+   "tab:Cost Breakdown"
+  ],
+  "text": "The two companies sit at different points of the same curve. **PixFlow** is early: its ratio falls **237 points** over the window as revenue catches up with a cost base built ahead of it. **NovaPay Finance** is already mature — its ratio moves only **6 points**, from 54% to 48%, because revenue and costs now grow at similar speeds. A young company's case rests on the slope; a mature one's on the level.",
+  "html": false
+ },
+ {
+  "kind": "section",
+  "path": [
+   "tab:Cost Breakdown"
+  ],
+  "text": "Where NovaPay Finance's costs go"
+ },
+ {
+  "kind": "chart",
+  "path": [
+   "tab:Cost Breakdown"
+  ],
+  "title": null,
+  "traces": [
+   {
+    "type": "bar",
+    "name": "People Expenses"
+   },
+   {
+    "type": "bar",
+    "name": "Sales & Marketing Expenses"
+   },
+   {
+    "type": "bar",
+    "name": "Operations Expenses"
+   },
+   {
+    "type": "bar",
+    "name": "IT Expenses"
+   },
+   {
+    "type": "bar",
+    "name": "Not itemized in the model"
+   }
+  ]
+ },
+ {
+  "kind": "markdown",
+  "path": [
+   "tab:Cost Breakdown"
+  ],
+  "text": "The largest itemized line is **Operations Expenses** at **21%** of 2029 costs; the fastest-growing from 2026 is **People Expenses** at 2.1%/yr. Sales & marketing shrinks from **3.2%** to **1.0%** of costs — the model assumes growth without paid acquisition, which is why its client curve is an organic floor. **63%** of NovaPay Finance's costs aren't broken out at this summary level (the gray block), so this covers only part of the base.",
+  "html": false
+ },
+ {
+  "kind": "section",
+  "path": [
+   "tab:Cost Breakdown"
+  ],
+  "text": "What to take from this"
+ },
+ {
+  "kind": "markdown",
+  "path": [
+   "tab:Cost Breakdown"
+  ],
+  "text": "- **Profitability here is a question of scale, not of pricing.** Both companies' margins improve because revenue outgrows a slow-moving cost base, not because costs are cut.\n- **PixFlow's case depends on the growth actually arriving** — the break-even year moves if revenue lands below plan, since the costs are committed either way. The Plan vs. Actual tab is the first check on that.\n- **The itemized lines are a partial view** — read the composition as a guide to the named lines, not the full cost structure.",
+  "html": false
+ },
+ {
+  "kind": "section",
+  "path": [
+   "tab:Clients & Volume"
+  ],
+  "text": "Clients & volume — where the growth comes from"
+ },
+ {
+  "kind": "markdown",
+  "path": [
+   "tab:Clients & Volume"
+  ],
+  "text": "Volume grows either because there are **more clients** or because **each client moves more** — and the two mean very different businesses. This tab splits the forecast along that line. The 2025 client count is the actual balance when the model was built, and 2026–2029 are year-end projections — so growth is measured from **2026**, comparing year-end to year-end.",
+  "html": false
+ },
+ {
+  "kind": "widget",
+  "path": [
+   "tab:Clients & Volume"
+  ],
+  "label": "Company",
+  "key": "cv_company",
+  "options": [
+   "PixFlow",
+   "NovaPay Finance"
+  ],
+  "value": "NovaPay Finance"
+ },
+ {
+  "kind": "kpis",
+  "path": [
+   "tab:Clients & Volume"
+  ],
+  "cards": [
+   {
+    "label": "Retail clients, 2026 → 2029",
+    "value": "3.42×"
+   },
+   {
+    "label": "Institutional clients, 2026 → 2029",
+    "value": "5.05×"
+   },
+   {
+    "label": "Volume per client",
+    "value": "0.33×"
+   },
+   {
+    "label": "Revenue per client (yearly)",
+    "value": "0.33×"
+   }
+  ]
+ },
+ {
+  "kind": "chart",
+  "path": [
+   "tab:Clients & Volume"
+  ],
+  "title": "NovaPay Finance — indexed, 2026 = 100",
+  "traces": [
+   {
+    "type": "scatter",
+    "name": "Retail clients"
+   },
+   {
+    "type": "scatter",
+    "name": "Institutional clients"
+   },
+   {
+    "type": "scatter",
+    "name": "Volume processed"
+   },
+   {
+    "type": "scatter",
+    "name": "Revenue per client (yearly)"
+   }
+  ]
+ },
+ {
+  "kind": "markdown",
+  "path": [
+   "tab:Clients & Volume"
+  ],
+  "text": "**NovaPay Finance** grows by **breadth.** Retail clients multiply **3.4×** and carry almost all of it — institutional clients stay at 0.3% of the base. Each client moves less as the base widens (volume per client **0.33×**), and with the take rate unchanged, revenue per client (yearly) follows it down to **0.33×**. That's the mass-market pattern: newer clients are smaller than the early ones, so growth comes from count.",
+  "html": false
+ },
+ {
+  "kind": "section",
+  "path": [
+   "tab:Clients & Volume"
+  ],
+  "text": "Both companies side by side — 2026 → 2029 multiple"
+ },
+ {
+  "kind": "chart",
+  "path": [
+   "tab:Clients & Volume"
+  ],
+  "title": null,
+  "traces": [
+   {
+    "type": "bar",
+    "name": "PixFlow"
+   },
+   {
+    "type": "bar",
+    "name": "NovaPay Finance"
+   }
+  ]
+ },
+ {
+  "kind": "markdown",
+  "path": [
+   "tab:Clients & Volume"
+  ],
+  "text": "Volume = clients × volume per client, so each company's volume growth splits cleanly into the two bars above. **PixFlow**: 1.17× clients × 2.16× per client = **2.53×** volume. **NovaPay Finance**: 3.42× clients × 0.33× per client = **1.14×** volume. The two companies reach growth from opposite ends — one by deepening each relationship, the other by adding relationships that are each worth less. Neither is better on its own: depth concentrates revenue in fewer accounts, breadth dilutes it but spreads the risk.",
+  "html": false
+ },
+ {
+  "kind": "section",
+  "path": [
+   "tab:Clients & Volume"
+  ],
+  "text": "What to take from this"
+ },
+ {
+  "kind": "markdown",
+  "path": [
+   "tab:Clients & Volume"
+  ],
+  "text": "- **Client count alone misreads both companies.** One grows revenue with a flat-to-falling retail base; the other grows its base far faster than its revenue.\n- **Revenue per client (yearly) is the metric to watch.** It's where the two strategies diverge, and where the Scenario Comparison tab shows the model is thinnest.\n- **All of it is organic.** Neither company has run paid acquisition in this model, so the client curves are what the existing channels deliver, not a ceiling.",
+  "html": false
+ },
+ {
+  "kind": "caption",
+  "path": [
+   "tab:Clients & Volume"
+  ],
+  "text": "Clients = retail + institutional, end of period. Per-client figures divide the year's volume or revenue by end-of-year clients. Measured from 2026, year-end to year-end."
+ },
+ {
+  "kind": "section",
+  "path": [
+   "tab:Plan vs. Actual"
+  ],
+  "text": "PixFlow Bridge revenue — first out-of-sample check"
+ },
+ {
+  "kind": "markdown",
+  "path": [
+   "tab:Plan vs. Actual"
+  ],
+  "text": "A projection is only as good as its first contact with reality. PixFlow's revenue model was built in **2025-11**, seeded with realized figures through **2025-07** — so those months match by construction and prove nothing. The honest test is the months *after* it was built: **2025-12** and **2026-01**, for **Bridge revenue**, against the **Conservative** scenario. **2025-10** is real too — after the seed, before the model was built — and shown for context. Every point is indexed to that month's plan = 100, so the chart shows real ratios — no absolute figure is published.",
+  "html": false
+ },
+ {
+  "kind": "kpis",
+  "path": [
+   "tab:Plan vs. Actual"
+  ],
+  "cards": [
+   {
+    "label": "Actual ÷ plan, 2025-12",
+    "value": "2.8×"
+   },
+   {
+    "label": "Actual ÷ plan, 2026-01",
+    "value": "2.4×"
+   },
+   {
+    "label": "Bridge volume vs. Jan–Jul 2025 avg",
+    "value": "3.0×"
+   },
+   {
+    "label": "Bridge take rate vs. Jan–Jul 2025",
+    "value": "-13%"
+   }
+  ]
+ },
+ {
+  "kind": "chart",
+  "path": [
+   "tab:Plan vs. Actual"
+  ],
+  "title": "Bridge revenue, indexed to plan = 100",
+  "traces": [
+   {
+    "type": "scatter",
+    "name": null
+   },
+   {
+    "type": "scatter",
+    "name": "Seeded (matches by construction)"
+   },
+   {
+    "type": "scatter",
+    "name": "Realized"
+   },
+   {
+    "type": "scatter",
+    "name": "Realized"
+   }
+  ]
+ },
+ {
+  "kind": "caption",
+  "path": [
+   "tab:Plan vs. Actual"
+  ],
+  "text": "Aug 2025, Sep 2025, Nov 2025 come from the gap rule used across the app — the higher of the real-month median and the constant-growth path between the neighboring months, capped between them — checked against internal records. The reading below uses the months with a direct record."
+ },
+ {
+  "kind": "markdown",
+  "path": [
+   "tab:Plan vs. Actual"
+  ],
+  "text": "**Reading.** After the model was built, realized bridge revenue came in at **2.4× to 2.8×** the Conservative plan — above it in both months, **2.6×** on average. 2025-10, before the model was built, already ran at **2.3×** — the gap opened before the plan was even written.",
+  "html": false
+ },
+ {
+  "kind": "markdown",
+  "path": [
+   "tab:Plan vs. Actual"
+  ],
+  "text": "**Why the gap.** The real bridge data on the Blockchain page explains it almost exactly. Against its Jan–Jul 2025 average, bridge **volume** in the post-build months ran **3.0×** higher while the take rate moved -13%, so bridge **revenue** ran **2.6×** higher — close to the 2.6× gap to plan. In other words, the model carried bridge revenue forward at roughly its first-half level, while the business had already grown its bridge volume severalfold. The miss is a volume assumption, not a pricing one.",
+  "html": false
+ },
+ {
+  "kind": "markdown",
+  "path": [
+   "tab:Plan vs. Actual"
+  ],
+  "text": "**What it means.** A conservative case is meant to be beaten, so the direction is right — but a 2.6× gap on the first out-of-sample months says the bridge line's growth assumption needs updating, not celebrating, especially since the higher level was already visible in the data before the model was built. It's also consistent with the Scenario Comparison tab, where the model's upside looks under-monetized.",
+  "html": false
+ },
+ {
+  "kind": "markdown",
+  "path": [
+   "tab:Plan vs. Actual"
+  ],
+  "text": "**Limits.** 2 post-build months, one product, one scenario. Bridge revenue is volatile month to month, so a few points can't separate a structural shift from a strong stretch. The other product lines have no realized figure for these months reliable enough to compare. The check gets stronger as realized months accumulate.",
+  "html": false
+ },
+ {
+  "kind": "section",
+  "path": [
+   "tab:Data"
+  ],
+  "text": "Raw data"
+ },
+ {
+  "kind": "widget",
+  "path": [
+   "tab:Data"
+  ],
+  "label": "Company",
+  "key": "data_company",
+  "options": [
+   "PixFlow",
+   "NovaPay Finance"
+  ],
+  "value": "NovaPay Finance"
+ },
+ {
+  "kind": "markdown",
+  "path": [
+   "tab:Data"
+  ],
+  "text": "**2025-2029 base forecast**",
+  "html": false
+ },
+ {
+  "kind": "dataframe",
+  "path": [
+   "tab:Data"
+  ],
+  "columns": [
+   "2025",
+   "2026",
+   "2027",
+   "2028",
+   "2029"
+  ]
+ },
+ {
+  "kind": "markdown",
+  "path": [
+   "tab:Data"
+  ],
+  "text": "**5-year scenarios**",
+  "html": false
+ },
+ {
+  "kind": "dataframe",
+  "path": [
+   "tab:Data"
+  ],
+  "columns": [
+   "Conservative",
+   "Pessimistic",
+   "Optimistic"
+  ]
+ }
+]
